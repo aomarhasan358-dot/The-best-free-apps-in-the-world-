@@ -1,0 +1,9 @@
+{
+  "name": "Copy of Copy of Panda Shadow System - V11",
+  "description": "نظام الباندا المتطور لإدارة الاتصالات المشفرة، الأرقام الوهمية، والذكاء الاصطناعي المتقدم.",
+  "requestFramePermissions": [
+    "camera",
+    "microphone",
+    "geolocation"
+  ]
+}

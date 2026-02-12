@@ -1,0 +1,17 @@
+
+{
+  "name": "جمناي العربي - النسخة الكاملة",
+  "short_name": "جمناي العربي",
+  "description": "مساعد ذكي يعمل بالذكاء الاصطناعي وبدون إنترنت",
+  "start_url": "./index.html",
+  "display": "standalone",
+  "background_color": "#0f172a",
+  "theme_color": "#2563eb",
+  "icons": [
+    {
+      "src": "https://cdn-icons-png.flaticon.com/512/2103/2103633.png",
+      "sizes": "512x512",
+      "type": "image/png"
+    }
+  ]
+}
